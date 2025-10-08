@@ -1,0 +1,124 @@
+2025-08-16 01:52:25,118 - INFO - WebDriver initialized successfully
+2025-08-16 01:52:25,119 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 01:53:18,057 - INFO - Page loaded successfully
+2025-08-16 01:53:18,057 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 01:53:22,810 - INFO - Scraping interrupted by user
+2025-08-16 01:53:29,201 - INFO - WebDriver initialized successfully
+2025-08-16 01:53:29,201 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 01:53:40,745 - INFO - Page loaded successfully
+2025-08-16 01:53:40,745 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 01:54:05,005 - INFO - Saved current page source to last_search.html
+2025-08-16 01:54:05,587 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 01:54:05,587 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 018-KADAPPURAM, Polling Station: 002-GMLP SCHOOL NORTH BUILDING,HOSABETTU
+2025-08-16 01:54:05,588 - WARNING - No data to save
+2025-08-16 01:54:06,743 - INFO - WebDriver closed
+2025-08-16 01:54:25,800 - INFO - WebDriver initialized successfully
+2025-08-16 01:54:25,800 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 01:54:37,364 - INFO - Page loaded successfully
+2025-08-16 01:54:37,365 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 01:54:57,850 - INFO - Saved current page source to last_search.html
+2025-08-16 01:54:58,360 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 01:54:58,360 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 019-BAVOOTAMOOLA, Polling Station: 001-S A T L P SCHOOL EAST BUILDING,BAVOOTAMOOLA
+2025-08-16 01:54:58,361 - WARNING - No data to save
+2025-08-16 01:54:59,502 - INFO - WebDriver closed
+2025-08-16 01:55:31,223 - INFO - WebDriver initialized successfully
+2025-08-16 01:55:31,223 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 01:55:43,782 - INFO - Page loaded successfully
+2025-08-16 01:55:43,782 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 01:57:48,173 - INFO - Saved current page source to last_search.html
+2025-08-16 01:57:48,642 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 01:57:48,643 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 020-AYYERKATTE, Polling Station: 001-G L P S UDYAWAR GATE EAST BUILDING ,UDYAVAR GATE
+2025-08-16 01:57:48,643 - WARNING - No data to save
+2025-08-16 01:57:49,800 - INFO - WebDriver closed
+2025-08-16 01:58:05,779 - INFO - WebDriver initialized successfully
+2025-08-16 01:58:05,779 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 01:58:17,838 - INFO - Page loaded successfully
+2025-08-16 01:58:17,838 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 01:58:47,827 - INFO - Saved current page source to last_search.html
+2025-08-16 01:58:48,327 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 01:58:48,328 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 020-AYYERKATTE, Polling Station: 002-G L P S UDYAWAR GATE WEST BUILDING ,UDYAVAR GATE
+2025-08-16 01:58:48,328 - WARNING - No data to save
+2025-08-16 01:58:49,480 - INFO - WebDriver closed
+2025-08-16 01:59:01,947 - INFO - WebDriver initialized successfully
+2025-08-16 01:59:01,947 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 01:59:14,630 - INFO - Page loaded successfully
+2025-08-16 01:59:14,630 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 01:59:31,516 - INFO - Saved current page source to last_search.html
+2025-08-16 01:59:32,122 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 01:59:32,122 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 021-KUNDUKOLAKE, Polling Station: 001-AL-SAQUEF ENGLISH MEDIUM HIGHER SECONDARY BUILDING UDYAVAR
+2025-08-16 01:59:32,122 - WARNING - No data to save
+2025-08-16 01:59:33,258 - INFO - WebDriver closed
+2025-08-16 01:59:42,671 - INFO - WebDriver initialized successfully
+2025-08-16 01:59:42,671 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 01:59:54,602 - INFO - Page loaded successfully
+2025-08-16 01:59:54,602 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 02:00:22,334 - INFO - Saved current page source to last_search.html
+2025-08-16 02:00:22,863 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 02:00:22,863 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 021-KUNDUKOLAKE, Polling Station: 002-G L P S UDYAWAR GATE NORTH BUILDING ,UDYAVAR GATE
+2025-08-16 02:00:22,864 - WARNING - No data to save
+2025-08-16 02:00:23,995 - INFO - WebDriver closed
+2025-08-16 02:00:36,550 - INFO - WebDriver initialized successfully
+2025-08-16 02:00:36,551 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 02:00:47,849 - INFO - Page loaded successfully
+2025-08-16 02:00:47,849 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 02:01:15,382 - INFO - Saved current page source to last_search.html
+2025-08-16 02:01:15,899 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 02:01:15,899 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 022-UDYAWAR SOUTH, Polling Station: 001-AL-SAQUEF ENGLISH MEDIUM SCHOOL WEST BUILDING LEFT SIDE ,UDYAVAR
+2025-08-16 02:01:15,900 - WARNING - No data to save
+2025-08-16 02:01:17,060 - INFO - WebDriver closed
+2025-08-16 02:01:26,783 - INFO - WebDriver initialized successfully
+2025-08-16 02:01:26,783 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 02:01:39,105 - INFO - Page loaded successfully
+2025-08-16 02:01:39,105 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 02:01:56,021 - INFO - Saved current page source to last_search.html
+2025-08-16 02:01:56,521 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 02:01:56,521 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 022-UDYAWAR SOUTH, Polling Station: 002-AL-SAQUEF ENGLISH MEDIUM SCHOOL WEST BUILDING RIGHT SIDE ,UDYAVAR
+2025-08-16 02:01:56,521 - WARNING - No data to save
+2025-08-16 02:01:57,681 - INFO - WebDriver closed
+2025-08-16 02:02:06,590 - INFO - WebDriver initialized successfully
+2025-08-16 02:02:06,590 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 02:02:19,547 - INFO - Page loaded successfully
+2025-08-16 02:02:19,547 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 02:02:47,896 - INFO - Saved current page source to last_search.html
+2025-08-16 02:02:48,332 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 02:02:48,332 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 023-UDYAWAR NORTH, Polling Station: 001-GLPS KUNJATHUR WEST BUILDING, UDYAWAR MADA
+2025-08-16 02:02:48,333 - WARNING - No data to save
+2025-08-16 02:02:49,492 - INFO - WebDriver closed
+2025-08-16 02:03:01,441 - INFO - WebDriver initialized successfully
+2025-08-16 02:03:01,441 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 02:03:14,055 - INFO - Page loaded successfully
+2025-08-16 02:03:14,055 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 02:03:33,727 - INFO - Saved current page source to last_search.html
+2025-08-16 02:03:34,110 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 02:03:34,110 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 023-UDYAWAR NORTH, Polling Station: 002-AL-SAQUEF ENGLISH MEDIUM SCHOOL SOUTH BUILDING LEFT SIDE,UDYAVAR
+2025-08-16 02:03:34,111 - WARNING - No data to save
+2025-08-16 02:03:35,281 - INFO - WebDriver closed
+2025-08-16 02:03:45,166 - INFO - WebDriver initialized successfully
+2025-08-16 02:03:45,166 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 02:03:58,154 - INFO - Page loaded successfully
+2025-08-16 02:03:58,155 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 02:04:15,005 - INFO - Saved current page source to last_search.html
+2025-08-16 02:04:15,349 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 02:04:15,349 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 024-UDYAWAR  MADA, Polling Station: 001-KUCHIKKAD ANGANWADI
+2025-08-16 02:04:15,350 - WARNING - No data to save
+2025-08-16 02:04:16,510 - INFO - WebDriver closed
+2025-08-16 02:04:26,162 - INFO - WebDriver initialized successfully
+2025-08-16 02:04:26,162 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-08-16 02:04:39,203 - INFO - Page loaded successfully
+2025-08-16 02:04:39,203 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-08-16 02:05:09,526 - INFO - Saved current page source to last_search.html
+2025-08-16 02:05:09,889 - INFO - Scraping completed. Data saved to voters_data.csv
+2025-08-16 02:05:09,889 - INFO - Summary: District: KASARGOD, Local Body: G14008-Manjeshwar, Ward: 024-UDYAWAR  MADA, Polling Station: 002-GLPS KUNJATHUR SOUTH BUILDING, UDYAWAR MADA
+2025-08-16 02:05:09,890 - WARNING - No data to save
+2025-08-16 02:05:11,030 - INFO - WebDriver closed
+2025-09-11 19:35:26,348 - INFO - WebDriver initialized successfully
+2025-09-11 19:35:26,349 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-09-11 19:36:00,588 - INFO - Page loaded successfully
+2025-09-11 19:36:00,589 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-09-11 19:36:21,594 - INFO - Scraping interrupted by user
+2025-09-11 19:37:20,306 - INFO - WebDriver initialized successfully
+2025-09-11 19:37:20,307 - INFO - Navigating to https://sec.kerala.gov.in/public/voters/list
+2025-09-11 19:37:56,828 - INFO - Page loaded successfully
+2025-09-11 19:37:56,828 - INFO - Page loaded. You may now solve the captcha, select dropdowns, and click the search button in the browser.
+2025-09-11 19:40:13,475 - INFO - Scraping interrupted by user
+2025-09-11 19:40:13,685 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/a3d5201872b0df22929b33757fa20254

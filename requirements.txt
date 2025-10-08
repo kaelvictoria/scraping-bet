@@ -1,0 +1,10 @@
+requests
+selenium
+webdriver-manager
+pandas
+numpy
+beautifulsoup4
+tqdm
+matplotlib
+seaborn
+lxml
